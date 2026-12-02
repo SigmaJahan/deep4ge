@@ -4,6 +4,12 @@
 
 A large dataset of **14,227 training logs** from mutated DNN programs (**9,845 faulty + 4,382 correct baselines**) with **31 columns logged per epoch** (epoch index, four train/val loss and accuracy metrics, and 26 dynamic indicators), designed for research on fault detection and diagnosis in deep learning systems.
 
+<p align="center">
+  <img src="figures/dataset-construction.png" alt="Dataset construction from DNN programs through fault injection, training, feature extraction and mutation validation" width="80%">
+  <br>
+  <em>How each faulty log is made. We inject a fault, train the program, log features every epoch and keep the run only if the mutation is valid.</em>
+</p>
+
 ## Dataset Summary
 
 | Property | Value |
@@ -31,6 +37,13 @@ A large dataset of **14,227 training logs** from mutated DNN programs (**9,845 f
 | Optimization | OCH, OCG | 1,240 | Optimizer and gradient clipping |
 | Weight | WCI, WAB, WRB | 1,985 | Weight initialization and bias |
 | Regularization | RCD, RAW, RCW, RRW | 254 | Dropout and regularization |
+
+<p align="center">
+  <img src="figures/loss-by-category.png" alt="Median training loss per epoch for each fault category and for correct programs" width="48%">
+  <img src="figures/diagnosis-confusion.png" alt="Normalized confusion matrix for fault diagnosis across seven categories" width="48%">
+  <br>
+  <em>Left, median training loss per fault category. Right, normalized fault-diagnosis confusion matrix.</em>
+</p>
 
 ## Quick Start
 

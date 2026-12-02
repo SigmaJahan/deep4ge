@@ -16,3 +16,14 @@ keywords:
   - dataset
   - software testing
   - fault diagnosis
+preferred-citation:
+  type: conference-paper
+  title: "Deep4ge: DNN Training Trajectories for Fault Detection and Diagnosis"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+  collection-title: "2026 IEEE International Conference on Software Maintenance and Evolution (ICSME)"
+  start: 1073
+  end: 1077
+  year: 2026
+  doi: "10.1109/ICSME67971.2026.00126"
